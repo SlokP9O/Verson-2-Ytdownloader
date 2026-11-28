@@ -14,6 +14,7 @@ jobs:
         id: build
         uses: flet-dev/flet-build-action@v1
         with:
+          path: src
           target: apk
           runner-python-version: "3.12"
           bundled-python-version: "3.12"
